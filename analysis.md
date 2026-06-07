@@ -1,0 +1,7 @@
+# Movie Ratings Analysis Summary
+
+For this assignment, I used the movie_ratings.csv file from the movie ratings option. The dataset started with 50 rows and 8 columns. It had stuff like the movie title, genre, year, reviewer ID, rating, times watched, if the person would recomend it, and what platform they watched it on. After I cleaned it by getting rid of missing important values and making sure the number columns were actually numbers, I ended up with 46 rows I could use.
+
+The biggest thing I noticed was that Musical movies had the highest average rating at 3.90. That sounds pretty good at first, but there were only 4 ratings for that genre, so I probably would not trust that too much. Animation had the most ratings with 16 total, and its average rating was 3.17. Sci-Fi had an average rating of 3.08, but only 27.3% of the Sci-Fi ratings said they would recommend the movie. Action movies had a lower average rating of 2.64, but 60.0% of those ratings still said they would recommend the movie, which I thought was kind of intresting.
+
+The chart shows the average rating by genre, which made it easier for me to compare the genres without just staring at the table. The main issue is that this dataset is still pretty small. Some genres had way more ratings than others, so the averages could be a little misleading. It also does not really tell me who rated the movies or when they rated them. A bigger dataset with more even genre counts would make the analysis a lot better.
